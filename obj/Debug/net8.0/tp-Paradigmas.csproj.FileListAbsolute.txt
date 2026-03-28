@@ -1,0 +1,15 @@
+C:\Users\MartinPC\tp-Paradigmas\bin\Debug\net8.0\tp-Paradigmas.exe
+C:\Users\MartinPC\tp-Paradigmas\bin\Debug\net8.0\tp-Paradigmas.deps.json
+C:\Users\MartinPC\tp-Paradigmas\bin\Debug\net8.0\tp-Paradigmas.runtimeconfig.json
+C:\Users\MartinPC\tp-Paradigmas\bin\Debug\net8.0\tp-Paradigmas.dll
+C:\Users\MartinPC\tp-Paradigmas\bin\Debug\net8.0\tp-Paradigmas.pdb
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.AssemblyInfoInputs.cache
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.AssemblyInfo.cs
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.csproj.CoreCompileInputs.cache
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.sourcelink.json
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.dll
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\refint\tp-Paradigmas.dll
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.pdb
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\tp-Paradigmas.genruntimeconfig.cache
+C:\Users\MartinPC\tp-Paradigmas\obj\Debug\net8.0\ref\tp-Paradigmas.dll
